@@ -1,0 +1,6 @@
+# GPU side only: needed to rebuild p6_records.json from raw images (see images/GET_IMAGES.md Section 6)
+# Python 3.10, CUDA 12.x, 2x Tesla T4 as reported in README.md
+torch==2.5.1
+torchvision
+ultralytics
+opencv-python
