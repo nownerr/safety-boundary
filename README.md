@@ -16,8 +16,8 @@ LICENSE                         MIT license
 MANIFEST_SHA256.txt             SHA-256 checksums of every other file in the package
 requirements.txt                local (CPU) environment pin: Python 3.11, numpy 2.4.6,
                                 scipy 1.17.1, scikit-learn 1.9.1, matplotlib 3.11.2
-requirements-gpu.txt            server (GPU) environment pin: Python 3.10, torch 2.5.1 +
-                                torchvision (CUDA 12.x), ultralytics, opencv-python
+requirements-gpu.txt            server (GPU) environment pin: Python 3.10, torch 2.5.1+cu118
+                                (CUDA 11.8), torchvision 0.20.1, ultralytics 8.4.118, opencv-python
 compat_paths.py                 path-compatibility shim (see below)
 code/synthetic/                 synthetic channel and offline real-channel scripts
                                 (boundary search, both certification routes, baselines,
@@ -71,7 +71,7 @@ prefix manually as described in the `nutstore_shim()` docstring of `compat_paths
 
 ## Use of AI-assisted tools
 
-Large language model assistants were used only for language polishing of the manuscript (improving grammar, clarity and conciseness) and for code organisation (tidying and formatting the experiment scripts). The AI tools were not used to design the methodology, derive the theoretical results, produce experimental data, or generate references. The authors reviewed and edited all affected content and take full responsibility for it.
+DeepSeek (DeepSeek-AI) was used only for language polishing of the manuscript (improving grammar, clarity and conciseness) and for code organisation (tidying and formatting the experiment scripts). DeepSeek was not used to design the methodology, derive the theoretical results, produce experimental data, or generate references. The authors reviewed and edited all affected content and take full responsibility for it.
 
 ## License
 

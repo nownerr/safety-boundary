@@ -1,7 +1,7 @@
 # GPU side only: needed to rebuild per-frame records from raw images
-# Python 3.10, CUDA 12.x, 2x Tesla T4 as used for the experiments
-# torchvision / ultralytics / opencv-python are pinned to releases compatible with torch 2.5.1
+# Python 3.10, torch 2.5.1+cu118 (CUDA 11.8), 2x Tesla T4 as used for the experiments
+# torchvision 0.20.1 matches torch 2.5.1; ultralytics 8.4.118 is the version recorded on the GPU server
 torch==2.5.1
 torchvision==0.20.1
-ultralytics==8.3.0
+ultralytics==8.4.118
 opencv-python==4.10.0.84
