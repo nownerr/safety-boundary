@@ -1,6 +1,7 @@
-# GPU side only: needed to rebuild p6_records.json from raw images (see images/GET_IMAGES.md Section 6)
-# Python 3.10, CUDA 12.x, 2x Tesla T4 as reported in README.md
+# GPU side only: needed to rebuild per-frame records from raw images
+# Python 3.10, CUDA 12.x, 2x Tesla T4 as used for the experiments
+# torchvision / ultralytics / opencv-python are pinned to releases compatible with torch 2.5.1
 torch==2.5.1
-torchvision
-ultralytics
-opencv-python
+torchvision==0.20.1
+ultralytics==8.3.0
+opencv-python==4.10.0.84
